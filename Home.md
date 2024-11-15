@@ -4,18 +4,11 @@
 
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/watcher_getting_started/watcherKS.jpg" style={{width:1000, height:'auto'}}/></div>
 
-[Get One Now](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html)
-<div class="get_one_now_container" style={{textAlign: 'center'}}>
-    <a class="get_one_now_item" href="https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html">
-            <strong><span><font color={'FFFFFF'} size={"4"}> Get One Now</font></span></strong>
-    </a>
-    <a class="get_one_now_item" href="https://www.youtube.com/watch?v=ny22Z0cAIqE">
-            <strong><span><font color={'FFFFFF'} size={"4"}> Watcher's Video</font></span></strong>
-    </a>
-    <a class="get_one_now_item" href="https://github.com/Seeed-Studio/OSHW-SenseCAP-Watcher">
-            <strong><span><font color={'FFFFFF'} size={"4"}> Github Repository</font></span></strong>
-    </a>
-</div>
+* [**Get One Now**](https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html)
+* [**Watcher's Video**](https://www.youtube.com/watch?v=ny22Z0cAIqE)
+* [**Github Repository**](https://github.com/Seeed-Studio/OSHW-SenseCAP-Watche)
+
+
 
 ## Catalogue for SenseCAP Watcher
 
@@ -24,6 +17,8 @@ Introducing the Watcher Product Catalogue, your comprehensive guide to setting u
 <div style={{textAlign:'center'}}><img src="https://files.seeedstudio.com/wiki/watcher_getting_started/Infrastructure.png" style={{width:1000, height:'auto'}}/></div>
 
 ### [Quick start guide](https://wiki.seeedstudio.com/getting_started_with_watcher/)
+
+* [Click here watch video](https://www.youtube.com/watch?v=Ono_v759R0Y)
 
 ### [Price and benefits](https://wiki.seeedstudio.com/watcher_price/)
 
@@ -111,3 +106,4 @@ Thank you for choosing our products! We are here to provide you with different s
   <a href="https://github.com/Seeed-Studio/wiki-documents/discussions/69" class="button_discussion"></a>
   </div>
 </div>
+
